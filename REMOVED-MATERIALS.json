@@ -1,0 +1,17 @@
+{
+  "repository": "Starbridge-API-Portal",
+  "previous_commit": "c10cb2cc2dc28f59e0fba623a3fd34350da4f391",
+  "removed": [
+    "Caddyfile.example",
+    "docs.html",
+    "index.html",
+    "preview.html",
+    "privacy.html",
+    "site-assets/console-preview.png",
+    "site-assets/logo.svg",
+    "site-assets/site.css",
+    "site-assets/site.js",
+    "terms.html"
+  ],
+  "reason": "撤下此前静态模板、静态控制台仿制图和替代站点。真实网站为sjapi.net；管理员连续实录与隐私遮挡仍待完成。原产品源码及生产部署未修改。"
+}
